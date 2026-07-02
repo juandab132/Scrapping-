@@ -1,0 +1,19 @@
+{
+  "name": "acculynx-scraper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Extrae las Communications (mensajes/emails/notas) de AccuLynx job por job, reutilizando tu sesion abierta a mano. Guarda todo en JSONL crudo para migrarlo despues.",
+  "type": "module",
+  "scripts": {
+    "login": "tsx src/login.ts",
+    "scrape": "tsx src/scrape.ts"
+  },
+  "dependencies": {
+    "playwright": "^1.61.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.0",
+    "tsx": "^4.22.4",
+    "typescript": "^5.9.3"
+  }
+}
